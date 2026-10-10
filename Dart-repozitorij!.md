@@ -29,7 +29,7 @@ this is what i wrote in my wiki folder in github. How can I make my code act nor
 ***
 
 
-# 1. varijable
+# 1. Varijable
 
 ### 1.1 Static varijable
 ```
@@ -360,7 +360,7 @@ Kod vraća
 {Ivo,Marko,Josip}
 {Mrtav ladan: 2002, Tesna Koža 1982, Mi nismo anđeči 1992}
 ```
-# klasa
+# Klasa
 ```
 class Student{
   String ime;
@@ -380,7 +380,7 @@ Kod vraća
 ```
 moje ime je ivan i imam 20 godina
 ```
-# Nasljeđiva
+# Nasljeđivanje
 ```
 class Osoba{
   String ime;
