@@ -2,9 +2,36 @@ this is what i wrote in my wiki folder in github. How can I make my code act nor
 
 # Dart
 
-# varijable
+# Sadržaj
+## 1. [Varijable](#1-Varijable)
+### 1.1 [Static varijable](#11-Static-varijable)
+### 1.2 [Dynamic i var](#12-Dynamic-i-var)
+### 1.3 [Final](#13-Final)
+### 1.4 [Const](#14-Const)
+## 2. [Operatori](#2-Operatori)
+### 2.1 [Aritmetički operatori](#21-Aritmetički-operatori)
+### 2.2 [Usporedni operatori](#22-Usporedni-operatori)
+### 2.3 [Logički operator](#23-Logički-operator)
+### 2.4 [Operator dodjeljivanja](#24-Operator-dodjeljivanja)
+### 2.5 [Inkrement-i-dekrement](#25-Inkrement-i-dekrement)
+### 2.6 [Null operatori](#26-Null-operatori)
+## 3. [Grananje](#3-Grananje)
+## 4. [Petlje](#4-Petlje)
+## 5. [Funkcije](#5-Funkcije)
+## 6. [Liste,Setovi,Mape](#6-Liste,Setovi,Mape)
+## 7. [Klase](#7-Klase)
+## 8. [Nasljeđivanje](#8-Nasljeđivanje)
+## 9. [Interface](#9-Interface)
+## 10. [Agregacija](#10-Agregacija)
+## 11. [Kompozicija](#11-Kompozicija)
 
-### Static varijable
+
+***
+
+
+# 1. varijable
+
+### 1.1 Static varijable
 ```
 void main() {
   int num = 1;
@@ -35,7 +62,7 @@ false
 null
 ```
 
-### dynamic i var
+### 1.2 Dynamic i var
 ```
 void main() {
   //dynamic
@@ -56,7 +83,7 @@ Kod vraća
 ivan
 1
 ```
-### final
+### 1.3 Final
 ```
 void main() {
   final ime = "mate";
@@ -75,7 +102,7 @@ Kod vraća
 ```
 mate
 ```
-### const
+### Const
 ```
 void main() {
   const ime = "mate";
@@ -117,7 +144,7 @@ Kod vraća
 1
 0
 ```
-### usporedni operatori
+### Usporedni operatori
 ```
 void main() {
   int broj1 = 2;
