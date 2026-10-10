@@ -1,29 +1,27 @@
-this is what i wrote in my wiki folder in github. How can I make my code act normally aka vertically
-
 # Dart
 
 # Sadržaj
-## 1. [Varijable](#1-Varijable)
-### 1.1 [Static varijable](#11-Static-varijable)
-### 1.2 [Dynamic i var](#12-Dynamic-i-var)
-### 1.3 [Final](#13-Final)
-### 1.4 [Const](#14-Const)
-## 2. [Operatori](#2-Operatori)
-### 2.1 [Aritmetički operatori](#21-Aritmetički-operatori)
-### 2.2 [Usporedni operatori](#22-Usporedni-operatori)
-### 2.3 [Logički operator](#23-Logički-operator)
-### 2.4 [Operator dodjeljivanja](#24-Operator-dodjeljivanja)
-### 2.5 [Inkrement-i-dekrement](#25-Inkrement-i-dekrement)
-### 2.6 [Null operatori](#26-Null-operatori)
-## 3. [Grananje](#3-Grananje)
-## 4. [Petlje](#4-Petlje)
-## 5. [Funkcije](#5-Funkcije)
-## 6. [Liste,Setovi,Mape](#6-Liste,Setovi,Mape)
-## 7. [Klase](#7-Klase)
-## 8. [Nasljeđivanje](#8-Nasljeđivanje)
-## 9. [Interface](#9-Interface)
-## 10. [Agregacija](#10-Agregacija)
-## 11. [Kompozicija](#11-Kompozicija)
+1. [Varijable](#1-varijable)
+   - [1.1 Static varijable](#11-static-varijable)
+   - [1.2 Dynamic i var](#12-dynamic-i-var)
+   - [1.3 Final](#13-final)
+   - [1.4 Const](#14-const)
+2. [Operatori](#2-operatori)
+   - [2.1 Aritmetički operatori](#21-aritmetički-operatori)
+   - [2.2 Usporedni operatori](#22-usporedni-operatori)
+   - [2.3 Logički operator](#23-logički-operator)
+   - [2.4 Operator dodjeljivanja](#24-operator-dodjeljivanja)
+   - [2.5 Inkrement i dekrement](#25-inkrement-i-dekrement)
+   - [2.6 Null operatori](#26-null-operatori)
+3. [Grananje](#3-grananje)
+4. [Petlje](#4-petlje)
+5. [Funkcije](#5-funkcije)
+6. [Liste, Setovi, Mape](#6-liste-setovi-mape)
+7. [Klase](#7-klase)
+8. [Nasljeđivanje](#8-nasljeđivanje)
+9. [Interface](#9-interface)
+10. [Agregacija](#10-agregacija)
+11. [Kompozicija](#11-kompozicija)
 
 
 ***
@@ -102,7 +100,7 @@ Kod vraća
 ```
 mate
 ```
-### Const
+### 1.4 Const
 ```
 void main() {
   const ime = "mate";
@@ -118,9 +116,9 @@ Kod vraća
 ```
 mate
 ```
-# Operatori
+# 2. Operatori
 
-### Aritmetički operatori
+### 2.1 Aritmetički operatori
 ```
 void main() {
   int zbrajanje = 20+20;
@@ -144,7 +142,7 @@ Kod vraća
 1
 0
 ```
-### Usporedni operatori
+### 2.2 Usporedni operatori
 ```
 void main() {
   int broj1 = 2;
@@ -167,7 +165,7 @@ Kod vraća
 3x false
 3x true
 ```
-### Logički operator
+### 2.3 Logički operator
 ```
 void main() {
   bool ImaOsobnu = true;
@@ -185,7 +183,7 @@ true
 true
 false
 ```
-### Operator dodjeljivanja
+### 2.4 Operator dodjeljivanja
 ```
 void main() {
   double age = 10;
@@ -207,7 +205,7 @@ Kod vraća
 50
 10
 ```
-### Inkrement i dekrement
+### 2.5 Inkrement i dekrement
 ```
 void main() {
   int a = 5;
@@ -224,7 +222,7 @@ Kod vraća
 6
 5
 ```
-### Null operatori
+### 2.6 Null operatori
 ```
 void main() {
   String? ime;
@@ -242,7 +240,7 @@ Nema Imena
 Null
 Marko
 ```
-# Grananje
+# 3. Grananje
 ```
 void main() {
   int broj = 5;
@@ -272,7 +270,7 @@ Broj je veći od 2
 Broj je veći od 4
 Broj je veći od 2
 ```
-# Petlje
+# 4. Petlje
 ```
 void main() {
   int broj = 5;
@@ -310,7 +308,7 @@ ivan
 marko
 josip
 ```
-# Funkcije
+# 5. Funkcije
 ```
 void main() {
   int a = 2;
@@ -332,7 +330,7 @@ Kod vraća
 5
 Dobar dan
 ```
-# Liste,Setovi,Mape
+# 6. Liste, Setovi, Mape
 ```
 void main() {
   List<int> brojevi = [1,2,2];
@@ -360,7 +358,7 @@ Kod vraća
 {Ivo,Marko,Josip}
 {Mrtav ladan: 2002, Tesna Koža 1982, Mi nismo anđeči 1992}
 ```
-# Klasa
+# 7. Klase
 ```
 class Student{
   String ime;
@@ -380,7 +378,7 @@ Kod vraća
 ```
 moje ime je ivan i imam 20 godina
 ```
-# Nasljeđivanje
+# 8. Nasljeđivanje
 ```
 class Osoba{
   String ime;
@@ -407,7 +405,7 @@ Kod vraća
 ```
 moje ime je ivan
 ```
-# Interface
+# 9. Interface
 ```
 class Osoba{
   ispis(){
@@ -431,7 +429,7 @@ Kod vraća
 ```
 moje ime je marko
 ```
-# Agregacija
+# 10. Agregacija
 ```
 class Osoba {
   String ime;
@@ -459,7 +457,7 @@ Kod vraća
 ivan
 00000
 ```
-# Kompozicija
+# 11. Kompozicija
 ```
 class Osoba {
   String ime;
