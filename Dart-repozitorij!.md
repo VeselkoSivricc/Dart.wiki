@@ -29,7 +29,12 @@
 
 # 1. Varijable
 
+Varijable služe za pohranjivanje podataka koje program koristi tijekom izvođenja.
+U Dartu svaka varijabla ima određeni tip. Npr int za cijele brojeve, double za decimalne brojeve.
+
 ### 1.1 Static varijable
+U ovom primjeru prikazani su osnovni tipovi podataka u Dartu. 
+Varijablama se dodjeljuju vrijednosti koje se zatim ispisuju pomoću naredbe print().
 ```
 void main() {
   int num = 1;
@@ -61,6 +66,8 @@ null
 ```
 
 ### 1.2 Dynamic i var
+U ovom primjeru prikazana je razlika između dynamic i var. 
+Dynamic dopušta promjenu tipa vrijednosti, dok var automatski određuje tip prema početnoj vrijednosti.
 ```
 void main() {
   //dynamic
@@ -82,6 +89,7 @@ ivan
 1
 ```
 ### 1.3 Final
+U ovom primjeru prikazuje se korištenje final, kojom se varijabli dodjeljuje vrijednost koja se kasnije ne može ponovno promijeniti.
 ```
 void main() {
   final ime = "mate";
@@ -101,6 +109,7 @@ Kod vraća
 mate
 ```
 ### 1.4 Const
+U ovom primjeru prikazuje se korištenje const za definiranje konstanti čije su vrijednosti poznate tijekom prevođenja programa.
 ```
 void main() {
   const ime = "mate";
@@ -117,8 +126,9 @@ Kod vraća
 mate
 ```
 # 2. Operatori
-
+Operatori omogućuju izvođenje računskih operacija, usporedbu vrijednosti, provjeru uvjeta i dodjeljivanje novih vrijednosti varijablama.
 ### 2.1 Aritmetički operatori
+U ovom primjeru prikazani su aritmetički operatori za zbrajanje, oduzimanje, množenje, dijeljenje i računanje ostatka dijeljenja.
 ```
 void main() {
   int zbrajanje = 20+20;
@@ -143,6 +153,7 @@ Kod vraća
 0
 ```
 ### 2.2 Usporedni operatori
+U ovom primjeru prikazani su usporedni operatori koji provjeravaju odnose između vrijednosti i vraćaju rezultat true ili false.
 ```
 void main() {
   int broj1 = 2;
@@ -162,10 +173,15 @@ void main() {
 ```
 Kod vraća
 ```
-3x false
-3x true
+true
+false
+false
+false
+true
+true
 ```
 ### 2.3 Logički operator
+U ovom primjeru prikazani su logički operatori &&, || i !, koji služe za odobravanje i negiranje logičkih uvjeta.
 ```
 void main() {
   bool ImaOsobnu = true;
@@ -184,6 +200,7 @@ true
 false
 ```
 ### 2.4 Operator dodjeljivanja
+U ovom primjeru prikazani su operatori dodjeljivanja koji mijenjaju postojeću vrijednost varijable pomoću računskih operacija.
 ```
 void main() {
   double age = 10;
@@ -206,6 +223,7 @@ Kod vraća
 10
 ```
 ### 2.5 Inkrement i dekrement
+U ovom primjeru prikazani su operatori ++ i --, kojima se vrijednost varijable povećava ili smanjuje za jedan.
 ```
 void main() {
   int a = 5;
@@ -223,6 +241,7 @@ Kod vraća
 5
 ```
 ### 2.6 Null operatori
+U ovom primjeru prikazani su operatori ??, ?. i ??=, koji pomažu pri rad s varijablama koje mogu sadržavati vrijednost null.
 ```
 void main() {
   String? ime;
@@ -241,6 +260,7 @@ Null
 Marko
 ```
 # 3. Grananje
+U ovom primjeru prikazuje se korištenje naredbi if, else if i else za izvršavanje različitih dijelova koda ovisno o ispunjenosti uvjeta.
 ```
 void main() {
   int broj = 5;
@@ -271,6 +291,7 @@ Broj je veći od 4
 Broj je veći od 2
 ```
 # 4. Petlje
+U ovom primjeru prikazane su petlje for, while, do-while i for-in, koje služe za ponavljanje naredbi i prolazak kroz elemente liste.
 ```
 void main() {
   int broj = 5;
@@ -309,6 +330,7 @@ marko
 josip
 ```
 # 5. Funkcije
+U ovom primjeru prikazuje se definiranje i pozivanje funkcija, korištenje parametara te vraćanje rezultata pomoću naredbe return.
 ```
 void main() {
   int a = 2;
@@ -331,6 +353,7 @@ Kod vraća
 Dobar dan
 ```
 # 6. Liste, Setovi, Mape
+U ovom primjeru prikazane su kolekcije List, Set i Map, koje služe za pohranjivanje više vrijednosti u obliku liste elemenata, jedinstvenih elemenata i parova ključeva i vrijednosti.
 ```
 void main() {
   List<int> brojevi = [1,2,2];
@@ -359,6 +382,7 @@ Kod vraća
 {Mrtav ladan: 2002, Tesna Koža 1982, Mi nismo anđeči 1992}
 ```
 # 7. Klase
+U ovom primjeru prikazuje se definiranje klase Student, njezinih svojstava i konstruktora te pozivanje metode na stvorenom objektu.
 ```
 class Student{
   String ime;
@@ -379,6 +403,7 @@ Kod vraća
 moje ime je ivan i imam 20 godina
 ```
 # 8. Nasljeđivanje
+U ovom primjeru prikazuje se nasljeđivanje pomoću ključne riječi extends, pri čemu klasa Student preuzima svojstva i metode klase Osoba te redefinira njezinu metodu.
 ```
 class Osoba{
   String ime;
@@ -406,6 +431,7 @@ Kod vraća
 moje ime je ivan
 ```
 # 9. Interface
+U ovom primjeru prikazuje se korištenje ključne riječi implements, kojom klasa Student implementira metodu definiranu u klasi Osoba.
 ```
 class Osoba{
   ispis(){
@@ -430,6 +456,7 @@ Kod vraća
 moje ime je marko
 ```
 # 10. Agregacija
+U ovom primjeru prikazuje se agregacija, pri kojoj objekt klase Student sadrži referencu na već stvoreni objekt klase Osoba.
 ```
 class Osoba {
   String ime;
@@ -458,6 +485,7 @@ ivan
 00000
 ```
 # 11. Kompozicija
+U ovom primjeru prikazuje se kompozicija, pri kojoj objekt klase Student tijekom stvaranja sam kreira objekte klase Osoba i pohranjuje ih u listu.
 ```
 class Osoba {
   String ime;
