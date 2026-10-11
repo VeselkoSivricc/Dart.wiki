@@ -515,6 +515,7 @@ marko
 # 12. Izvori
 ```
 Dart - https://dart.dev/
+Dart uvod u jezik - https://dart.dev/language
 Geeksforgeeks - https://www.geeksforgeeks.org/dart/dart-tutorial/
 Learn The Dart Programming Language - Complete Free Course! - https://www.youtube.com/watch?v=JZukfxvc7Mc
 ```
