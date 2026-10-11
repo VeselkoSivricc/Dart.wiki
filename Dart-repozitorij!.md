@@ -2,7 +2,7 @@
 
 # Sadržaj
 1. [Varijable](#1-varijable)
-   - [1.1 Static varijable](#11-static-varijable)
+   - [1.1 Osnovni tipovi podataka](#11-osnovni-tipovi-podataka)
    - [1.2 Dynamic i var](#12-dynamic-i-var)
    - [1.3 Final](#13-final)
    - [1.4 Const](#14-const)
@@ -33,7 +33,7 @@
 Varijable služe za pohranjivanje podataka koje program koristi tijekom izvođenja.
 U Dartu svaka varijabla ima određeni tip. Npr int za cijele brojeve, double za decimalne brojeve.
 
-### 1.1 Static varijable
+### 1.1 Osnovni tipovi podataka
 U ovom primjeru prikazani su osnovni tipovi podataka u Dartu. 
 Varijablama se dodjeljuju vrijednosti koje se zatim ispisuju pomoću naredbe print().
 ```
