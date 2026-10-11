@@ -22,7 +22,7 @@
 9. [Interface](#9-interface)
 10. [Agregacija](#10-agregacija)
 11. [Kompozicija](#11-kompozicija)
-11. [Izvori](#11-Izvori)
+12. [Izvori](#12-izvori)
 
 
 ***
@@ -512,4 +512,9 @@ ivan
 marko
 ```
 
-# 12.Izvori
+# 12. Izvori
+```
+Dart - https://dart.dev/
+Geeksforgeeks - https://www.geeksforgeeks.org/dart/dart-tutorial/
+Learn The Dart Programming Language - Complete Free Course! - https://www.youtube.com/watch?v=JZukfxvc7Mc
+```
